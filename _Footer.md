@@ -1,0 +1,1 @@
+(c) 2018 ae app lab | sticker-app
