@@ -1,5 +1,7 @@
-<img src="https://github.com/midhunhk/ae-sticker-app/blob/master/app/src/main/res/mipmap-xxhdpi/ic_launcher.png" align="left" /> **Welcome to the ae-sticker-app wiki!**
+<img src="https://github.com/midhunhk/ae-sticker-app/blob/gh-pages/resources/icon/app_icon.png" align="left" /> **Welcome to the ae-sticker-app wiki!**
 
 The AE Sticker App is an app that provides some custom Stickers for WhatsApp.
 
-The Android app code is based on the [sample app](https://github.com/WhatsApp/stickers/blob/master/android/) created by [WhatsApp](https://github.com/WhatsApp/).
+The Android app code is based on the [sample app](https://github.com/WhatsApp/stickers/blob/master/android/) created by [WhatsApp](https://github.com/WhatsApp/) and follows the guidelines set by them.
+
+It mainly consists of custom vector stickers.
