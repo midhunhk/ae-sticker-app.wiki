@@ -1,4 +1,4 @@
-<img src="https://github.com/midhunhk/ae-sticker-app/blob/gh-pages/resources/icon/app-icon_v2.png" align="left" /> **Welcome to the ae-sticker-app wiki!**
+<img src="https://github.com/midhunhk/ae-sticker-app/blob/gh-pages/resources/icon/app-icon_v2.png" align="left" width="144" /> **Welcome to the ae-sticker-app wiki!**
 
 The AE Sticker App is an app that provides some custom Stickers for WhatsApp.
 
