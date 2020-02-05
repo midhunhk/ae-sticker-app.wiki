@@ -1,5 +1,6 @@
 It seems like the following apps on the PlayStore were cloned from the code in this repository.
 
- - com.arthobot.stickers.memestickers
+ - [com.arthobot.stickers.memestickers](https://play.google.com/store/apps/details?id=com.arthobot.stickers.memestickers&hl=en)
  - com.ngapak.apps.stickerapp
  - com.StickersPro
+ - [com.exploittecnologia.apps.stickerapp](https://play.google.com/store/apps/details?id=com.exploittecnologia.apps.stickerapp&hl=en)
