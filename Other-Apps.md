@@ -4,3 +4,6 @@ It seems like the following apps on the PlayStore were cloned from the code in t
  - com.ngapak.apps.stickerapp
  - com.StickersPro
  - [com.exploittecnologia.apps.stickerapp](https://play.google.com/store/apps/details?id=com.exploittecnologia.apps.stickerapp&hl=en)
+ - com.bamlineapps.apps.stickersapex
+ - com.gapps.anime.stickerswa
+ - com.gapps.emoji.stickers
