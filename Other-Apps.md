@@ -7,3 +7,4 @@ It seems like the following apps on the PlayStore were cloned from the code in t
  - com.bamlineapps.apps.stickersapex
  - com.gapps.anime.stickerswa
  - com.gapps.emoji.stickers
+ - com.gapps.anime.stickerswa
