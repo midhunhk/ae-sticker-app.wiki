@@ -11,3 +11,4 @@ It seems like the following apps on the PlayStore were cloned from the code in t
  - [com.krayir.app.stickerapp](http://play.google.com/store/apps/details?id=com.krayir.app.stickerapp)
  - com.stickerspack.lovestickers.allinonestickers
  - com.jr.apps.bpp
+ - com.bamlineapps.apps.stickersapex
