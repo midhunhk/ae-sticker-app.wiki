@@ -13,3 +13,4 @@ It seems like the following apps on the PlayStore were cloned from the code in t
  - com.jr.apps.bpp
  - com.bamlineapps.apps.stickersapex
  - [com.lunar.project.blackpinkstickers](https://play.google.com/store/apps/details?id=com.lunar.project.blackpinkstickers&hl=en)
+ - com.AP.apps.stickers
