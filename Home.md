@@ -6,6 +6,8 @@ The Android app code is based on the [sample app](https://github.com/WhatsApp/st
 
 It mainly consists of custom vector stickers.
 
+https://stickers-app.en.uptodown.com/android
+
 ### Beta Testing Opt-In
 Navigate to the below URL to Opt-In to the Beta Program.  
 https://play.google.com/apps/testing/com.ae.apps.stickerapp
